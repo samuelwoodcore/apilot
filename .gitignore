@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local runtime state
+.apilot/
+
+# Logs
+*.log
+
+# Build artifacts
+apilot
+*.exe
+
+# OS/editor noise
+.DS_Store
